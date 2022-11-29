@@ -9,7 +9,7 @@ For more information access Show Me The Code tab.
 Name | Registration
 ---- | --------
 Caio César Oliveira | 190085291
-Erick Melo |
+Erick Melo | 190027355
 Ciro |
 Lameque |
 Luis |
