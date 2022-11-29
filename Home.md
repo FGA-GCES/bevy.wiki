@@ -1,13 +1,26 @@
 # Welcome to the Bevy Wiki!
 
-#### Wiki responsible for tracking the team's sprints in the discipline
+### Wiki responsible for tracking the team's sprints in the discipline
 
 For more information access Show Me The Code tab.
+
+### Members
+
+Name | Registration
+---- | --------
+Caio César Oliveira | 190085291
+Erick Melo |
+Ciro |
+Lameque |
+Luis |
+Victor |
+Pedro |
 
 ## Version History
 
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 28/11/2022 |  0.0.1 |  Create Home |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
+
 
 
