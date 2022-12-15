@@ -14,8 +14,17 @@ In this issue we tried to enable error returning from FromReflect implementation
 
 In this issue we tried to make a change in layout of bevy website, where the images would be letterboxed on some screens. So have been made some changes and described for the collaborators, by the way were very actives. To follow the steps, have a lot of comments in this issue and in the [PR #494](https://github.com/bevyengine/bevy-website/pull/494) oppened for this issue too. This problem was solved and the PR was accepted.
 
+
+## Pairing [Ciro Costa](https://github.com/ciro-c) and [Victor Lima](https://github.com/vital14)
+
+### Issue [#488](https://github.com/bevyengine/bevy-website/issues/488)
+
+In this issues we fixed the anchors navigation where it was cutting off the content of the page, that could causa a minor confusion on the user. We made the [PR #499](https://github.com/bevyengine/bevy-website/pull/499), it's still yet to be reviewed and approved. 
+
+
 ## Version History
 
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 15/12/2022 |  1.0.0 |  Create Second Show Me The Code in Wiki |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
+| 15/12/2022 | 1.1.0 | Added Pair 2 contribution | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
