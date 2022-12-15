@@ -21,6 +21,6 @@ Pedro Henrique Carvalho Campos| 190036435
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 28/11/2022 |  0.0.1 |  Create Home |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
-| 15/11/2022 |  0.0.2 | Added _Matricula_ | [Ciro](https://github.com/ciro-c) | []() |
+| 15/12/2022 |  0.0.2 | Added _Matricula_ | [Ciro](https://github.com/ciro-c) | []() |
 
 
