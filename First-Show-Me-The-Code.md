@@ -10,8 +10,16 @@ In this issue we tried to make a change in layout of bevy website, where the ima
 
 In this issue we better describe for new contributors how to run the localhost of the page assets in website Bevy, that wasn't in description, and we broke because of this. When we descover how to run we contibuite with extra description and It's possible to see in this [PR #496](https://github.com/bevyengine/bevy-website/pull/496). The problem was solved, and was reviewed, but not accepted yet.
 
+## Pairing [Ciro Costa](https://github.com/ciro-c) and [Victor Lima](https://github.com/vital14)
+
+### Issues: none
+
+### Problems: 
+We found out bevy's community is made, for the most part, from really experienced people. That means the documentation, issues descriptions and communication are not beginner friendly. A lot of issues that were tagged with 'good-first-issue' weren't issues with a difficulty that a newbie could work on. Not to mention that in the discord of the game engine the follow up with the maintainer was very slow
+
 ## Version History
 
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 28/11/2022 |  1.0.0 |  Create Show Me The Code in Wiki |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
+| 15/11/2022 | 1.1.0 | Updated with Pair 2 info | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
