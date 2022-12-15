@@ -22,4 +22,4 @@ We found out bevy's community is made, for the most part, from really experience
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 28/11/2022 |  1.0.0 |  Create Show Me The Code in Wiki |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
-| 15/11/2022 | 1.1.0 | Updated with Pair 2 info | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
+| 15/12/2022 | 1.1.0 | Updated with Pair 2 info | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
