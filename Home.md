@@ -10,7 +10,7 @@ Name | Registration
 ---- | --------
 Caio César Oliveira | 190085291
 Erick Melo | 190027355
-Ciro |
+Ciro | 190011611
 Lameque |
 Luis |
 Victor Souza Dantas Martins Lima | 190044403
@@ -21,6 +21,6 @@ Pedro Henrique Carvalho Campos| 190036435
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 28/11/2022 |  0.0.1 |  Create Home |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
-
+| 15/11/2022 |  0.0.2 | Added _Matricula_ | [Ciro](https://github.com/ciro-c) | []() |
 
 
