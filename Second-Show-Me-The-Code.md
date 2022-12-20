@@ -21,6 +21,9 @@ In this issue we tried to make a change in layout of bevy website, where the ima
 
 In this issues we fixed the anchors navigation where it was cutting off the content of the page, that could causa a minor confusion on the user. We made the [PR #499](https://github.com/bevyengine/bevy-website/pull/499), it's still yet to be reviewed and approved. 
 
+### Issue [#18](https://github.com/bevyengine/bevy_github_ci_template/issues/18)
+
+In this issues we fixed the version from the ci toolchain that was using action-rs which is not being updated anymore to dtolnay. We made the [PR #21](https://github.com/bevyengine/bevy_github_ci_template/pull/21), it's still yet to be reviewed and approved. 
 
 ## Version History
 
@@ -28,3 +31,4 @@ In this issues we fixed the anchors navigation where it was cutting off the cont
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 15/12/2022 |  1.0.0 |  Create Second Show Me The Code in Wiki |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
 | 15/12/2022 | 1.1.0 | Added Pair 2 contribution | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
+| 19/12/2022 | 1.2.0 | Added Pair 2 contribution | [Victor Lima](https://github.com/vital14) | [Ciro Costa](https://github.com/ciro-c)
