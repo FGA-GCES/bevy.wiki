@@ -28,6 +28,12 @@ In this issues we fixed the anchors navigation where it was cutting off the cont
 
 In this issues we fixed the version from the ci toolchain that was using action-rs which is not being updated anymore to dtolnay. We made the [PR #21](https://github.com/bevyengine/bevy_github_ci_template/pull/21), it's still yet to be reviewed and approved. 
 
+## Pairing [Lameque Fernandes](https://github.com/LamequeFernandes) and [Pedro Henrique](https://github.com/Peh099)
+
+### Issue [#6953](https://github.com/bevyengine/bevy/issues/6953)
+
+In this edition, we've improved some of the documentation on some upgrades. We made [PR #6958] (https://github.com/bevyengine/bevy/pull/6958), it has not yet been reviewed and approved.
+
 ## Version History
 
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
@@ -35,3 +41,4 @@ In this issues we fixed the version from the ci toolchain that was using action-
 | 15/12/2022 |  1.0.0 |  Create Second Show Me The Code in Wiki |   [Caio César](https://github.com/oCaioOliveira)    |   [Erick Melo](https://github.com/ErickMVdO)   |
 | 15/12/2022 | 1.1.0 | Added Pair 2 contribution | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
 | 19/12/2022 | 1.2.0 | Added Pair 2 contribution | [Victor Lima](https://github.com/vital14) | [Ciro Costa](https://github.com/ciro-c)
+| 20/12/2022 | 1.3.0 | Added Pair 2 contribution | [Lameque Fernandes](https://github.com/LamequeFernandes) | [Pedro Henrique](https://github.com/Peh099)
