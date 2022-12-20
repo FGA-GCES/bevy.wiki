@@ -12,7 +12,6 @@ Caio César Oliveira | 190085291
 Erick Melo | 190027355
 Ciro | 190011611
 Lameque | 180104390
-Luis |
 Victor Souza Dantas Martins Lima | 190044403
 Pedro Henrique Carvalho Campos| 190036435
 
