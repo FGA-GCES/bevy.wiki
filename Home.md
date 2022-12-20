@@ -2,7 +2,7 @@
 
 ### Wiki responsible for tracking the team's sprints in the discipline
 
-For more information access Show Me The Code tab.
+The object of this Wiki is expand the knowledge acquired in Configuration Management and Software Evolution class. For more information access Show Me The Code's tab.
 
 ### Members
 
