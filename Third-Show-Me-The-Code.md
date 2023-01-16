@@ -2,11 +2,14 @@
 
 ## Pairing [Caio Oliveira](https://github.com/oCaioOliveira) and [Erick Melo](https://github.com/ErickMVdO)
 
-Issue [#5539](https://github.com/bevyengine/bevy/issues/5539)
+### Issue [#5539](https://github.com/bevyengine/bevy/issues/5539)
 In this issue we better describe for new contributors how to adopt pull requests, a section that not is described in [Contributing.md](https://github.com/bevyengine/bevy/blob/main/CONTRIBUTING.md). So we openned a [PR #6895](https://github.com/bevyengine/bevy/pull/6895) with solution. The problem was solved, was reviewed, and have been accepted.
 
-Issue [#5967](https://github.com/bevyengine/bevy/issues/5967)
+### Issue [#5967](https://github.com/bevyengine/bevy/issues/5967)
 In this issue we tried to enable error returning from FromReflect trait. So we worked on a solution, but the problem was solved by someone else, so we went for another issue.
+
+### Issue [#6035](https://github.com/bevyengine/bevy/pull/6035)
+Objective of this issue is Add ReplaceChildren and ClearChildren EntityCommands. We are interested on that.
 
 ## Pairing [Ciro Costa](https://github.com/ciro-c) and [Victor Lima](https://github.com/vital14)
 
