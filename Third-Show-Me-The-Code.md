@@ -21,11 +21,19 @@ This pr [#499](https://github.com/bevyengine/bevy-website/pull/499) was closed a
 
 In this issues we changed action used in CI workflow [PR #519](https://github.com/bevyengine/bevy-website/pull/519), it's still yet to be reviewed and approved. 
 
+### Update Issue [#18](https://github.com/bevyengine/bevy_github_ci_template/issues/18)
+
+This pr [#21](https://github.com/bevyengine/bevy_github_ci_template/pull/21) was approved but not merged yet.
+
+### Issue [#248](https://github.com/bevyengine/bevy-assets/issues/248)
+
+In this issue we have changed the destination of an asset that was conflicting and causing problems into the engine [PR #284](https://github.com/bevyengine/bevy-assets/pull/284), it's still yet to be reviewed and approved. 
+
 
 ## Version History
 
 |    Data    | Versão |            Descrição           |       Autor     |    Revisor    |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 16/01/2022 |  1.0.0 |  Create Third Show Me The Code in Wiki | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
-(https://github.com/Peh099)
 | 16/01/2022 |  1.1.0 |  Add description in Third Show Me The Code | [Caio César](https://github.com/oCaioOliveira) | -
+| 16/01/2022 |  1.0.0 |  Adding issue to 248 to pair |[Victor Lima](https://github.com/vital14) | [Ciro Costa](https://github.com/ciro-c)
