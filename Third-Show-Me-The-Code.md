@@ -44,4 +44,4 @@ In this issue we tried Update type to childBuilder methods, because not always g
 | 16/01/2022 |  1.0.0 |  Create Third Show Me The Code in Wiki | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
 | 16/01/2022 |  1.1.0 |  Add description in Third Show Me The Code | [Caio César](https://github.com/oCaioOliveira) | -
 | 16/01/2022 |  1.0.0 |  Adding issue to 248 to pair |[Victor Lima](https://github.com/vital14) | [Ciro Costa](https://github.com/ciro-c)
-| 17/01/2022 |  1.0.0 | Adding issue to 7229 to pair | [Lameque Fernandes](https://github.com/LamequeFernandes) | [Pedro Henrique](https://github.com/Peh099)
+| 17/01/2022 |  1.0.0 | Adding issue to 7229 to pair | [Pedro Henrique](https://github.com/Peh099)| [Lameque Fernandes](https://github.com/LamequeFernandes) 
