@@ -29,6 +29,13 @@ This pr [#21](https://github.com/bevyengine/bevy_github_ci_template/pull/21) was
 
 In this issue we have changed the destination of an asset that was conflicting and causing problems into the engine [PR #284](https://github.com/bevyengine/bevy-assets/pull/284), it's approved and merged. 
 
+## Pairing [Lameque Fernandes](https://github.com/LamequeFernandes) and [Pedro Henrique](https://github.com/Peh099)
+
+### Issue [#7244](https://github.com/bevyengine/bevy/issues/7229)
+
+In this issue we tried Update type to childBuilder methods, because not always guaranteed that the children entities
+ will be in an array-like container. A PR was opened to resolve the issue [PR #7244](https://github.com/bevyengine/bevy/pull/7244) 
+
 
 ## Version History
 
@@ -37,3 +44,4 @@ In this issue we have changed the destination of an asset that was conflicting a
 | 16/01/2022 |  1.0.0 |  Create Third Show Me The Code in Wiki | [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14)
 | 16/01/2022 |  1.1.0 |  Add description in Third Show Me The Code | [Caio César](https://github.com/oCaioOliveira) | -
 | 16/01/2022 |  1.0.0 |  Adding issue to 248 to pair |[Victor Lima](https://github.com/vital14) | [Ciro Costa](https://github.com/ciro-c)
+| 17/01/2022 |  1.0.0 | Adding issue to 7229 to pair | [Lameque Fernandes](https://github.com/LamequeFernandes) | [Pedro Henrique](https://github.com/Peh099)
