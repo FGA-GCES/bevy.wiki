@@ -8,9 +8,6 @@ In this issue we better describe for new contributors how to adopt pull requests
 ### Issue [#5967](https://github.com/bevyengine/bevy/issues/5967)
 In this issue we tried to enable error returning from FromReflect trait. So we worked on a solution, but the problem was solved by someone else, so we went for another issue.
 
-### Issue [#6035](https://github.com/bevyengine/bevy/pull/6035)
-Objective of this issue is Add ReplaceChildren and ClearChildren EntityCommands. We are interested on that.
-
 ## Pairing [Ciro Costa](https://github.com/ciro-c) and [Victor Lima](https://github.com/vital14)
 
 ### Update issue [#488](https://github.com/bevyengine/bevy-website/issues/488)
