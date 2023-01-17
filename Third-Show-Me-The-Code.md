@@ -27,7 +27,7 @@ This pr [#21](https://github.com/bevyengine/bevy_github_ci_template/pull/21) was
 
 ### Issue [#248](https://github.com/bevyengine/bevy-assets/issues/248)
 
-In this issue we have changed the destination of an asset that was conflicting and causing problems into the engine [PR #284](https://github.com/bevyengine/bevy-assets/pull/284), it's still yet to be reviewed and approved. 
+In this issue we have changed the destination of an asset that was conflicting and causing problems into the engine [PR #284](https://github.com/bevyengine/bevy-assets/pull/284), it's approved and merged. 
 
 
 ## Version History
