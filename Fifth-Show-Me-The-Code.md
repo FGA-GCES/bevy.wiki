@@ -14,10 +14,12 @@ In this issue, the user is asked to be informed about the use of the `text_field
 ## Pairing [Ciro Costa](https://github.com/ciro-c) and [Victor Lima](https://github.com/vital14)
 
 PRs revised:
+
  Engine:
  - [Pr 7541](https://github.com/bevyengine/bevy/pull/7541) - Improve mesh uniform inverse transpose precision (GPU)
  - [Pr 7537](https://github.com/bevyengine/bevy/pull/7537) - Allow prepass in webgl
  - [Pr 7530](https://github.com/bevyengine/bevy/pull/7530) - Optimize .nth() and .last() for event iterators 
+
  Website:
  - [Pr 521](https://github.com/bevyengine/bevy-website/pull/521) - Changes in documentation 
 
