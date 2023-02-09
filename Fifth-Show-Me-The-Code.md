@@ -32,6 +32,15 @@ This pr [#21](https://github.com/bevyengine/bevy_github_ci_template/pull/21) was
 In this issue we have revised the Licenses from the repo of ci-template that was out of date, the pr [#23](https://github.com/bevyengine/bevy_github_ci_template/pull/23) is waiting for approval
 
 
+## Pairing [Lameque Fernandes](https://github.com/LamequeFernandes) and [Pedro Henrique](https://github.com/Peh099)
+
+### Update Issue
+
+Engine: 
+- Issue [#6953](https://github.com/bevyengine/bevy/issues/6953), [PR #6958](https://github.com/bevyengine/bevy/pull/6958)
+- Issue [#7244](https://github.com/bevyengine/bevy/issues/7229), [PR #7244](https://github.com/bevyengine/bevy/pull/7244)
+
+
 ## Version History
 
 |    Date  | Version |            Description  |       Author |    Reviewer |
@@ -39,3 +48,4 @@ In this issue we have revised the Licenses from the repo of ci-template that was
 | 08/02/2022 |  1.0.0 |  Create Fifth Show Me The Code in Wiki | [Caio César](https://github.com/oCaioOliveira) | - |
 | 09/02/2022 |  1.0.1 |  Adding issue #7273 | [Erick Melo](https://github.com/ErickMVdO) | [Caio César](https://github.com/oCaioOliveira) |
 | 09/02/2022 |  1.0.2 |  Added ohter pair| [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14) |
+| 09/02/2022 |  1.0.3 |  Added ohter pair| [Lameque Fernandes](https://github.com/LamequeFernandes) | [Pedro Henrique](https://github.com/Peh099) |
