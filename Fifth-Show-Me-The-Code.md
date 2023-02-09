@@ -23,6 +23,14 @@ PRs revised:
  Website:
  - [Pr 521](https://github.com/bevyengine/bevy-website/pull/521) - Changes in documentation 
 
+### Update Issue [#18](https://github.com/bevyengine/bevy_github_ci_template/issues/18)
+
+This pr [#21](https://github.com/bevyengine/bevy_github_ci_template/pull/21) was approved but not merged yet.
+
+### Issue [#4](https://github.com/bevyengine/bevy_github_ci_template/issues/4)
+
+In this issue we have revised the Licenses from the repo of ci-template that was out of date, the pr [#23](https://github.com/bevyengine/bevy_github_ci_template/pull/23) is waiting for approval
+
 
 ## Version History
 
