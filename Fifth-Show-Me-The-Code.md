@@ -36,10 +36,18 @@ In this issue we have revised the Licenses from the repo of ci-template that was
 
 ### Update Issue
 
-Engine: 
-- Issue [#6953](https://github.com/bevyengine/bevy/issues/6953), [PR #6958](https://github.com/bevyengine/bevy/pull/6958)
-- Issue [#7244](https://github.com/bevyengine/bevy/issues/7229), [PR #7244](https://github.com/bevyengine/bevy/pull/7244)
+#### Engine: 
 
+Issues:
+- Issue [#6953](https://github.com/bevyengine/bevy/issues/6953)
+- Issue [#7244](https://github.com/bevyengine/bevy/issues/7229) 
+
+PRs:
+- [PR #6958](https://github.com/bevyengine/bevy/pull/6958), issue: [#6953](https://github.com/bevyengine/bevy/issues/6953)
+   - Three more commits were made, where we changed a SystemParams error handling, so that other parameters could be used in the function.
+The way to call a function in the engine has also been corrected.
+
+- [PR #7244](https://github.com/bevyengine/bevy/pull/7244)
 
 ## Version History
 
