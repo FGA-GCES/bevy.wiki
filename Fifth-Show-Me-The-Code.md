@@ -11,9 +11,21 @@ This PR made the name less verbose without sacrificing clarity. So we reviewed a
 ### Issue [#7273](https://github.com/bevyengine/bevy/issues/7273)
 In this issue, the user is asked to be informed about the use of the `text_field` field, from the TextStyle struc, when the user uses a custom scaling. Then the PR [#7578](https://github.com/bevyengine/bevy/pull/7578) was opened.
 
+## Pairing [Ciro Costa](https://github.com/ciro-c) and [Victor Lima](https://github.com/vital14)
+
+PRs revised:
+ Engine:
+ - [Pr 7541](https://github.com/bevyengine/bevy/pull/7541) - Improve mesh uniform inverse transpose precision (GPU)
+ - [Pr 7537](https://github.com/bevyengine/bevy/pull/7537) - Allow prepass in webgl
+ - [Pr 7530](https://github.com/bevyengine/bevy/pull/7530) - Optimize .nth() and .last() for event iterators 
+ Website:
+ - [Pr 521](https://github.com/bevyengine/bevy-website/pull/521) - Changes in documentation 
+
+
 ## Version History
 
 |    Date  | Version |            Description  |       Author |    Reviewer |
 |  --------  |  ----  |            ----------          | --------------- |    -------    |
 | 08/02/2022 |  1.0.0 |  Create Fifth Show Me The Code in Wiki | [Caio César](https://github.com/oCaioOliveira) | - |
 | 09/02/2022 |  1.0.1 |  Adding issue #7273 | [Erick Melo](https://github.com/ErickMVdO) | [Caio César](https://github.com/oCaioOliveira) |
+| 09/02/2022 |  1.0.2 |  Added ohter pair| [Ciro Costa](https://github.com/ciro-c) | [Victor Lima](https://github.com/vital14) |
