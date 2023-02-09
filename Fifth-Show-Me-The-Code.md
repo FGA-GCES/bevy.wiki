@@ -5,6 +5,9 @@
 ### PR [#7509](https://github.com/bevyengine/bevy/pull/7509)
 In this PR was removed one useless variable. So we reviewed and run tests to make sure that nothing get wrong. The code was reviewed, and we approved, recently the maintainer accepted the PR.
 
+### PR [#7568](https://github.com/bevyengine/bevy/pull/7568#pullrequestreview-1290263966)
+This PR made the name less verbose without sacrificing clarity. So we reviewed and run tests to make sure that nothing get wrong. The code was reviewed, and we approved.
+
 ## Version History
 
 |    Date  | Version |            Description  |       Author |    Reviewer |
